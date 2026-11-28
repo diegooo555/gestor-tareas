@@ -1,0 +1,26 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.formulario {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#input-tarea {
+  flex: 1;
+  padding: 0.5rem;
+}
+
+li {
+  cursor: pointer;
+  padding: 0.4rem 0;
+}
+
+.completada {
+  text-decoration: line-through;
+  color: #888;
+}
